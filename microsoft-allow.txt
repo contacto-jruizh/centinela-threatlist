@@ -3,8 +3,8 @@
 # Dominios PERMITIDOS (microsoft). Formato: uno por linea.
 #
 # Curador: Jesus Ruiz, asesor de cyberseguridad
-# Date: 18 November 2026 16:36:44 (UTC)
-# Dominios: 42
+# Date: 05 December 2026 23:50:00 (UTC)
+# Dominios: 44
 #
 # Pi-hole Allowlist: https://raw.githubusercontent.com/contacto-jruizh/centinela-threatlist/main/microsoft-allow.txt
 # UniFi:             https://raw.githubusercontent.com/contacto-jruizh/centinela-threatlist/main/unifi/microsoft-allow.txt
@@ -28,6 +28,7 @@ microsoftonline.com
 msauth.net
 msftauth.net
 msftauthimages.net
+novoinjertoscom-my.sharepoint.com
 o365apps.net
 o365cdn.com
 office.com
@@ -53,3 +54,4 @@ teams.cloud.microsoft
 teams.events.data.microsoft.com
 teams.microsoft.com
 whiteboard.microsoft.com
+www.sharepoint.com

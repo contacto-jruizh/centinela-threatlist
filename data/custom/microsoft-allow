@@ -52,6 +52,9 @@ eu-teams.events.data.microsoft.com
 # --- SharePoint / OneDrive ---
 sharepoint.com
 sharepointonline.com
+# Sitio personal (OneDrive) del tenant novoinjertos.com y web publica de SharePoint.
+novoinjertoscom-my.sharepoint.com
+www.sharepoint.com
 onedrive.com
 onedrive.live.com
 storage.live.com
