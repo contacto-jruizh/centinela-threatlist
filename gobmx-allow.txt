@@ -3,7 +3,7 @@
 # Dominios PERMITIDOS (gobierno de Mexico). Formato: uno por linea.
 #
 # Curador: Jesus Ruiz, asesor de cyberseguridad
-# Date: 05 December 2026 23:55:05 (UTC)
+# Date: 05 December 2026 23:55:17 (UTC)
 # Dominios: 99
 #
 # Pi-hole Allowlist: https://raw.githubusercontent.com/contacto-jruizh/centinela-threatlist/main/gobmx-allow.txt
