@@ -8,7 +8,7 @@
 # Pi-hole: cada linea es match EXACTO; solo se enumeran subdominios y APIs.
 #
 # Curador: Jesus Ruiz, asesor de cyberseguridad
-# Date: 05 December 2026 23:55:17 (UTC)
+# Date: 05 December 2026 23:55:56 (UTC)
 # Dominios bloqueados: 307
 #
 # Pi-hole Adlist (bloqueo):      https://raw.githubusercontent.com/contacto-jruizh/centinela-threatlist/main/streaming-block.txt

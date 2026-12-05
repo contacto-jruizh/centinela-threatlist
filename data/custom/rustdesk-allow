@@ -1,0 +1,29 @@
+# rustdesk-allow - Centinela: ALLOWLIST RustDesk (escritorio remoto)
+# Formato: un dominio por linea. Se publica como rustdesk-allow.txt (Pi-hole)
+# y unifi/rustdesk-allow.txt (formato UniFi).
+#
+# Dominios que usa el cliente oficial (verificado en el codigo fuente:
+# rustdesk/hbb_common src/config.rs -> RENDEZVOUS_SERVERS, y
+# rustdesk/rustdesk src/common.rs -> API/update/licencias):
+#   rs-ny.rustdesk.com : servidor publico de rendezvous + relay
+#                        (ID/rendezvous TCP-UDP 21116; relay TCP 21117).
+#                        Desde 2026 es el unico en RENDEZVOUS_SERVERS.
+#   api.rustdesk.com   : comprobacion de actualizaciones (/version/latest).
+#   admin.rustdesk.com : API server por defecto de RustDesk Server Pro.
+#   rustdesk.com       : sitio, descargas y licencias (/api/lic/license/check).
+# Los servidores rs-sg/rs-cn se conservan para clientes antiguos (hoy sin
+# registro A). NO se permite rustdesk.io: el cliente no lo usa y las listas
+# de adblock/malware lo bloquean (posible typosquat/mirror).
+
+# --- Servidores oficiales (rendezvous / relay) ---
+rs-ny.rustdesk.com
+rs-sg.rustdesk.com
+rs-cn.rustdesk.com
+
+# --- API / licencias / actualizaciones ---
+api.rustdesk.com
+admin.rustdesk.com
+
+# --- Sitio y descargas ---
+rustdesk.com
+www.rustdesk.com

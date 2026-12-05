@@ -27,7 +27,7 @@ Listas separadas para **control** y **velocidad**:
 | `gaming-block.txt` | Bloqueo tiendas de videojuegos Steam/Nintendo (Pi-hole Adlist) | ~KB | inmediata |
 | `gaming-allow.txt` | Whitelist gaming (vacía por ahora) | ~KB | inmediata |
 | `unifi/gaming-block.txt` (+`-inline`) | Tiendas gaming a bloquear, formato UniFi | ~KB | inmediata |
-| `microsoft-allow.txt` / `apple-allow.txt` / `whatsapp-allow.txt` / `youtube-allow.txt` / `banks-allow.txt` / `gobmx-allow.txt` | Allowlists sin bloqueo: fabricantes, bancos y gobierno de México (también `unifi/`) | ~KB | inmediata |
+| `microsoft-allow.txt` / `apple-allow.txt` / `whatsapp-allow.txt` / `youtube-allow.txt` / `banks-allow.txt` / `gobmx-allow.txt` / `rustdesk-allow.txt` | Allowlists sin bloqueo: fabricantes, bancos, gobierno de México y RustDesk (también `unifi/`) | ~KB | inmediata |
 | `bulk/ads-trackers.txt` | Agregado: ads/trackers | ~2 MB | mensual |
 | `bulk/malware.txt` | Agregado: malware (URLHaus) | ~10 KB | mensual |
 | `bulk/phishing.txt` | Agregado: phishing | ~10 MB | mensual |
@@ -42,7 +42,7 @@ Fuentes agregadas por categoría (carpeta `bulk/`), con guard anti-FP contra Tra
 ## Nunca bloquear (regla fija)
 
 **WhatsApp, LinkedIn, Telegram, Spotify, Claude, Apple, Microsoft, YouTube,
-Adobe, la banca y el Gobierno de México NUNCA se bloquean.** Cada uno vive en su propia allowlist (un
+Adobe, RustDesk, la banca y el Gobierno de México NUNCA se bloquean.** Cada uno vive en su propia allowlist (un
 dominio = una sola lista), y el generador aplica `whitelist.txt` **+ todas** las
 `*-allow.txt` a las listas `bulk/`, así que ningún feed puede bloquearlos:
 
@@ -57,6 +57,7 @@ dominio = una sola lista), y el generador aplica `whitelist.txt` **+ todas** las
 | YouTube | `youtube-allow.txt` | `youtube.com`, `googlevideo.com`… |
 | Bancos (BBVA, Banorte, Santander…) | `banks-allow.txt` | `bbva.mx`, `bbvanet.com.mx`, `banorte.com`, `santander.com.mx`… |
 | Gobierno de México (federal, autónomo y estatal) | `gobmx-allow.txt` | `www.gob.mx`, `curp.gob.mx`, `sat.gob.mx`, `idse.imss.gob.mx`, `cdmx.gob.mx`… |
+| RustDesk (escritorio remoto) | `rustdesk-allow.txt` | `rs-ny.rustdesk.com` (rendezvous/relay), `api.rustdesk.com`, `admin.rustdesk.com`, `rustdesk.com`… |
 | Globales | `whitelist.txt` | `gob.mx` (cubre todo `*.gob.mx`), `google.com`, `translate.google.com`, `rae.es`, `adobe.com` |
 
 > Regla: **un dominio = una sola lista** (UniFi/Pi-hole exigen únicos).

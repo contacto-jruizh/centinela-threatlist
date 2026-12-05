@@ -1,0 +1,1 @@
+admin.rustdesk.com;api.rustdesk.com;rs-cn.rustdesk.com;rs-ny.rustdesk.com;rs-sg.rustdesk.com;rustdesk.com;www.rustdesk.com
