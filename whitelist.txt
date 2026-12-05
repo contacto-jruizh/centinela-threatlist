@@ -25,6 +25,13 @@ adobe.com
 # Permitir siempre: Cosmotienda (partial: cubre subdominios)
 cosmotienda.com
 
+# Permitir siempre: SharePoint / OneDrive del tenant novoinjertos.com
+# Pedido explicito del usuario: se dejan AQUI (whitelist.txt, archivo visible)
+# y NO en microsoft-allow para respetar "un dominio = una sola lista".
+# Pi-hole/UniFi aplican match por sufijo, asi que cubren sus subdominios.
+novoinjertoscom-my.sharepoint.com
+www.sharepoint.com
+
 # Ejemplo:
 # canva.com
 # microsoftonline.com

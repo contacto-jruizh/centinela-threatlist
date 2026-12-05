@@ -15,7 +15,6 @@ microsoftonline.com
 msauth.net
 msftauth.net
 msftauthimages.net
-novoinjertoscom-my.sharepoint.com
 o365apps.net
 o365cdn.com
 office.com
@@ -41,4 +40,3 @@ teams.cloud.microsoft
 teams.events.data.microsoft.com
 teams.microsoft.com
 whiteboard.microsoft.com
-www.sharepoint.com
