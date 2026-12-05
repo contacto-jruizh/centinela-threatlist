@@ -2,7 +2,8 @@
 #
 # NOTA: los dominios por servicio ya viven en su propia allowlist
 # (ai-allow, streaming-allow, social-allow, vpn-allow, microsoft-allow,
-#  apple-allow, whatsapp-allow, youtube-allow). AQUI solo los globales.
+#  apple-allow, whatsapp-allow, youtube-allow). AQUI van los globales y los
+#  permitidos puntuales pedidos por el usuario (tenant SharePoint, RustDesk).
 # Regla: un dominio = una sola lista (no duplicar; UniFi exige unicos).
 # El generador aplica whitelist.txt + TODAS las *-allow.txt al bulk.
 
@@ -31,6 +32,23 @@ cosmotienda.com
 # Pi-hole/UniFi aplican match por sufijo, asi que cubren sus subdominios.
 novoinjertoscom-my.sharepoint.com
 www.sharepoint.com
+
+# Permitir siempre: RustDesk (escritorio remoto)
+# Dominios del cliente oficial (verificado en rustdesk/hbb_common src/config.rs
+# -> RENDEZVOUS_SERVERS, y rustdesk/rustdesk src/common.rs):
+#   rs-ny  = rendezvous + relay publico (TCP/UDP 21116; relay TCP 21117)
+#   rs-sg / rs-cn = servidores historicos (clientes antiguos)
+#   api    = comprobacion de actualizaciones (/version/latest)
+#   admin  = API server por defecto de RustDesk Server Pro
+#   raiz   = sitio, descargas y licencias (/api/lic/license/check)
+# NO se permite rustdesk.io: el cliente no lo usa y las listas lo bloquean.
+rs-ny.rustdesk.com
+rs-sg.rustdesk.com
+rs-cn.rustdesk.com
+api.rustdesk.com
+admin.rustdesk.com
+rustdesk.com
+www.rustdesk.com
 
 # Ejemplo:
 # canva.com
