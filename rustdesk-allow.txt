@@ -3,7 +3,7 @@
 # Dominios PERMITIDOS (RustDesk - escritorio remoto). Formato: uno por linea.
 #
 # Curador: Jesus Ruiz, asesor de cyberseguridad
-# Date: 05 December 2026 23:55:56 (UTC)
+# Date: 05 December 2026 23:56:09 (UTC)
 # Dominios: 7
 #
 # Pi-hole Allowlist: https://raw.githubusercontent.com/contacto-jruizh/centinela-threatlist/main/rustdesk-allow.txt
