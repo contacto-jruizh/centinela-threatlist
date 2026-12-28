@@ -50,6 +50,12 @@ admin.rustdesk.com
 rustdesk.com
 www.rustdesk.com
 
+# Permitir siempre: portales de facturacion (exclusion pedida por el usuario)
+# Excepcion puntual del host del portal; no abre el resto de sanborns.com.mx
+# ni de walmart.com.
+facturaelectronica.sanborns.com.mx
+facturacion-clientes.walmart.com
+
 # Ejemplo:
 # canva.com
 # microsoftonline.com
