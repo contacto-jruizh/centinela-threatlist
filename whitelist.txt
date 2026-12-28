@@ -56,6 +56,9 @@ www.rustdesk.com
 facturaelectronica.sanborns.com.mx
 facturacion-clientes.walmart.com
 
+# Permitir siempre: Expedia Mexico (pedido explicito del usuario)
+www.expedia.mx
+
 # Ejemplo:
 # canva.com
 # microsoftonline.com
