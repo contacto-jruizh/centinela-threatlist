@@ -65,6 +65,9 @@ www.walmart.com.mx
 # Permitir siempre: Aeromexico (pedido explicito del usuario)
 www.aeromexico.com
 
+# Permitir siempre: Apple Location Services (pedido explicito del usuario)
+gsp-ssl.ls.apple.com
+
 # Ejemplo:
 # canva.com
 # microsoftonline.com
