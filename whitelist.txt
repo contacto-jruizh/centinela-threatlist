@@ -59,6 +59,9 @@ facturacion-clientes.walmart.com
 # Permitir siempre: Expedia Mexico (pedido explicito del usuario)
 www.expedia.mx
 
+# Permitir siempre: Walmart Mexico (pedido explicito del usuario)
+www.walmart.com.mx
+
 # Ejemplo:
 # canva.com
 # microsoftonline.com
