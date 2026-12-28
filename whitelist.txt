@@ -67,6 +67,7 @@ www.aeromexico.com
 
 # Permitir siempre: Apple Location Services (pedido explicito del usuario)
 gsp-ssl.ls.apple.com
+configuration.ls.apple.com
 
 # Ejemplo:
 # canva.com
